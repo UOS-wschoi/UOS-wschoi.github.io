@@ -75,5 +75,41 @@ window.CARDNEWS = [
    "img/cardnews/06_05.jpg",
    "img/cardnews/06_06.jpg"
   ]
+ },
+ {
+  "title": "나눔: 부임 첫해부터, 22년의 나눔",
+  "color": "#1F5AAE",
+  "slides": [
+   "img/cardnews/07_01.jpg",
+   "img/cardnews/07_02.jpg",
+   "img/cardnews/07_03.jpg",
+   "img/cardnews/07_04.jpg",
+   "img/cardnews/07_05.jpg",
+   "img/cardnews/07_06.jpg"
+  ]
+ },
+ {
+  "title": "살림: 학교 살림을 맡아 본 사람",
+  "color": "#17468F",
+  "slides": [
+   "img/cardnews/08_01.jpg",
+   "img/cardnews/08_02.jpg",
+   "img/cardnews/08_03.jpg",
+   "img/cardnews/08_04.jpg",
+   "img/cardnews/08_05.jpg",
+   "img/cardnews/08_06.jpg"
+  ]
+ },
+ {
+  "title": "현장: 제자와 함께, 학교 이름으로",
+  "color": "#12336F",
+  "slides": [
+   "img/cardnews/09_01.jpg",
+   "img/cardnews/09_02.jpg",
+   "img/cardnews/09_03.jpg",
+   "img/cardnews/09_04.jpg",
+   "img/cardnews/09_05.jpg",
+   "img/cardnews/09_06.jpg"
+  ]
  }
 ];
