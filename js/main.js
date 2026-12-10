@@ -124,3 +124,22 @@
   }
   addEventListener("scroll", mark, { passive: true }); mark();
 })();
+
+/* 본편 영상: 누르면 그 자리에서 재생한다. 파일로 연 경우에는 유튜브로 넘어간다. */
+(function () {
+  const a = document.getElementById("filmPlay");
+  if (!a || !/^https?:$/.test(location.protocol)) return;
+  a.addEventListener("click", function (e) {
+    e.preventDefault();
+    const f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + a.dataset.yt + "?autoplay=1&rel=0&playsinline=1";
+    f.title = "최원석의 약속 – 본편";
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.allowFullscreen = true;
+    const box = document.createElement("div");
+    box.className = "film-play";
+    box.appendChild(f);
+    a.replaceWith(box);
+  });
+})();
